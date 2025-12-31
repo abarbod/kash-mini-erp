@@ -1,5 +1,5 @@
 -- ============================================================
--- MiniERP (Grocery Edition) — Supabase PostgreSQL Migration
+-- Kash MiniERP  — Supabase PostgreSQL Migration
 -- Vue.js frontend + Supabase (Postgres) backend
 -- Modules: Multi-tenant, CoA, Journal, Invoicing, Purchases,
 -- Inventory movements, VAT, Payments, Settings

@@ -1,7 +1,7 @@
 PRD — Open Source Mini ERP for Small business
 Product name
 
-MiniERP (Grocery Edition)
+Kash MiniERP 
 
 Vision
 

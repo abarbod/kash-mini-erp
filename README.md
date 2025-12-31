@@ -1,6 +1,6 @@
-# MiniERP - Grocery Edition
+# Kash Mini-ERP - Run your business, simply
 
-Open source Mini ERP for small grocery businesses with double-entry accounting, invoicing, purchases, inventory, and VAT management.
+Open source Mini ERP for small  businesses with double-entry accounting, invoicing, purchases, inventory, and VAT management.
 
 ## Tech Stack
 
